@@ -1,5 +1,14 @@
 # WooCommerce Variable Manager
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** WooCommerce plugin for configurable sleep products and reusable product templates (beta).
+>
+> **ES:** Plugin WooCommerce para productos de descanso configurables y plantillas reutilizables (beta).
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **0.10.1-beta · © 2026 Eduardo Yauri**
 
 See [LICENSE](LICENSE) for original-code rights. This public repository is used for CI and engineering; rights to WordPress, WooCommerce and other third-party components remain under their respective licenses.
